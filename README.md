@@ -2,6 +2,8 @@
 
 A Crossy Road inspired game built with vanilla JavaScript and HTML5 Canvas. Navigate through traffic and obstacles to reach the other side!
 
+![UB Crossy preview](./preview.png)
+
 ## 🎮 Features
 
 - 🚗 Crossy Road-style gameplay
